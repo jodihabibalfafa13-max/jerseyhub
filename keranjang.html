@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang | FootyHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">⚽ FootyHub</div>
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="keranjang.html" class="active">Keranjang</a>
+        <a href="transaksi.html">Transaksi</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h2>🛒 Keranjang Belanja</h2>
+    <table class="cart-table">
+        <tr>
+            <th>Produk</th>
+            <th>Kode</th>
+            <th>Ukuran</th>
+            <th>Harga</th>
+            <th>Jumlah</th>
+            <th>Total</th>
+        </tr>
+        <tr>
+            <td>Manchester United Home 2023</td>
+            <td>MU2023H</td>
+            <td>L</td>
+            <td>Rp 650.000</td>
+            <td>1</td>
+            <td>Rp 650.000</td>
+        </tr>
+    </table>
+
+    <form class="form-keranjang" action="transaksi.html" method="get">
+    <h3>🧾 Data Pemesanan</h3>
+    <label>Nama Pembeli</label>
+    <input type="text" name="nama" placeholder="Masukkan nama lengkap">
+    <label>Alamat Pengiriman</label>
+    <textarea name="alamat" placeholder="Masukkan alamat lengkap"></textarea>
+    <button type="submit" class="btn-primary">Lanjut ke Transaksi</button>
+</form>
+
+</main>
+
+<footer>
+    <div class="footer-menu">
+        <a href="index.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/1946/1946433.png" alt="">
+            <span>Home</span>
+        </a>
+        <a href="katalog.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="">
+            <span>Katalog</span>
+        </a>
+        <a href="keranjang.html" class="active">
+            <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" alt="">
+            <span>Keranjang</span>
+        </a>
+        <a href="transaksi.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/833/833314.png" alt="">
+            <span>Transaksi</span>
+        </a>
+    </div>
+    <p>&copy; 2025 FootyHub</p>
+</footer>
+
+</body>
+</html>

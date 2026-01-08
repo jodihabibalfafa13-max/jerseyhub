@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi | FootyHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">⚽ FootyHub</div>
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="keranjang.html">Keranjang</a>
+        <a href="transaksi.html" class="active">Transaksi</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h2>💳 Transaksi Pembayaran</h2>
+    <form class="form-transaksi">
+        <label>Nama Lengkap</label>
+        <input type="text" placeholder="Masukkan nama anda" required>
+
+        <label>Metode Pembayaran</label>
+        <select>
+            <option>Transfer Bank</option>
+            <option>QRIS / E-Wallet</option>
+            <option>Kartu Kredit</option>
+        </select>
+
+        <label>Diskon (%)</label>
+        <input type="number" placeholder="Masukkan diskon jika ada" min="0" max="100">
+
+        <label>Alamat Pengiriman</label>
+        <textarea placeholder="Masukkan alamat lengkap" required></textarea>
+
+        <button type="submit" class="btn-primary">Konfirmasi Pembayaran</button>
+    </form>
+</main>
+
+<footer>
+    <div class="footer-menu">
+        <a href="index.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/1946/1946433.png" alt="">
+            <span>Home</span>
+        </a>
+        <a href="katalog.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="">
+            <span>Katalog</span>
+        </a>
+        <a href="keranjang.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" alt="">
+            <span>Keranjang</span>
+        </a>
+        <a href="transaksi.html" class="active">
+            <img src="https://cdn-icons-png.flaticon.com/512/833/833314.png" alt="">
+            <span>Transaksi</span>
+        </a>
+    </div>
+    <p>&copy; 2025 FootyHub</p>
+</footer>
+
+</body>
+</html>
